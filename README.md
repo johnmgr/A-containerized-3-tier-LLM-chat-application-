@@ -1,9 +1,9 @@
 # DT1 2026 :  Wit & Spark Chat Engine (Assignment 1)
 
 
-GitHub username: johnmgr. 
-Docker Hub username : budhamagarjohn. 
-Live deployment: http://<VM_External_IP>:8501 (firewalled). 
+* **GitHub username:** johnmgr. 
+* **Docker Hub username:** budhamagarjohn. 
+* **Live deployment:** http://<VM_External_IP>:8501 (firewalled). 
 
 ## Introduction
 A containerized 3-tier LLM chat application built for university assessment. The system connects a custom **Streamlit UI frontend** to a **Flask proxy backend** that securely routes prompts to the **OpenRouter API**, deployed on a Google Cloud Platform (GCP) Virtual Machine using **Docker & Docker Compose**.
